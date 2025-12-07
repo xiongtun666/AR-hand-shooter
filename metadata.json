@@ -1,0 +1,7 @@
+{
+  "name": "AR Gesture Shooter",
+  "description": "An AR shooting game controlled by hand gestures. Use a pistol gesture to aim and fire at incoming flying discs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
